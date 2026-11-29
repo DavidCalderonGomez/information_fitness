@@ -1,0 +1,80 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# =========================
+# Virtual environments
+# =========================
+.venv/
+venv/
+env/
+ENV/
+
+# =========================
+# Jupyter
+# =========================
+.ipynb_checkpoints/
+
+# =========================
+# Build and distribution
+# =========================
+build/
+dist/
+*.egg-info/
+
+# =========================
+# Testing and caches
+# =========================
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# =========================
+# Compiled executables
+# =========================
+*.exe
+*.dll
+*.so
+*.dylib
+*.o
+*.a
+*.class
+
+# =========================
+# Temporary files
+# =========================
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+# =========================
+# IDE and operating system
+# =========================
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# =========================
+# Secrets and local configuration
+# =========================
+.env
+.env.*
+!.env.example
+
+# =========================
+# Optional: large generated data
+# Uncomment if you don't want these files
+# uploaded to GitHub.
+# =========================
+# data/processed/
+# results/
+# *.npy
+# *.npz
